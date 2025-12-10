@@ -15,46 +15,6 @@
         tools:layout_editor_absoluteX="-1dp"
         tools:layout_editor_absoluteY="0dp" />
 
-    <ImageButton
-        android:id="@+id/imageButton9"
-        android:layout_width="52dp"
-        android:layout_height="60dp"
-        android:adjustViewBounds="true"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/house_chimney__5_"
-        tools:layout_editor_absoluteX="32dp"
-        tools:layout_editor_absoluteY="791dp" />
-
-    <ImageButton
-        android:id="@+id/imageButton10"
-        android:layout_width="52dp"
-        android:layout_height="60dp"
-        android:adjustViewBounds="true"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/inventory_alt__2__removebg_preview"
-        tools:layout_editor_absoluteX="90dp"
-        tools:layout_editor_absoluteY="791dp"/>
-
-    <ImageButton
-        android:id="@+id/imageButton11"
-        android:layout_width="52dp"
-        android:layout_height="60dp"
-        android:adjustViewBounds="true"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/bell_notification_social_media__2_"
-        tools:layout_editor_absoluteX="246dp"
-        tools:layout_editor_absoluteY="791dp"  />
-
-    <ImageButton
-        android:id="@+id/imageButton12"
-        android:layout_width="52dp"
-        android:layout_height="60dp"
-        android:adjustViewBounds="true"
-        android:scaleType="fitCenter"
-        app:srcCompat="@drawable/circle_user__2_"
-        tools:layout_editor_absoluteX="310dp"
-        tools:layout_editor_absoluteY="791dp"/>
-
     <TextView
         android:id="@+id/textView16"
         android:layout_width="wrap_content"
@@ -140,6 +100,7 @@
             android:layout_marginStart="16dp"
             android:text="Change Password"
             android:textSize="16sp" />
+
     </LinearLayout>
 
     <TextView
@@ -228,6 +189,7 @@
             android:layout_marginStart="16dp"
             android:text="About"
             android:textSize="16sp" />
+
     </LinearLayout>
 
     <androidx.cardview.widget.CardView
@@ -238,5 +200,47 @@
         app:cardElevation="4dp"
         tools:layout_editor_absoluteX="128dp"
         tools:layout_editor_absoluteY="114dp"/>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.material.bottomappbar.BottomAppBar
+            android:id="@+id/bottom_app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            app:fabCradleMargin="10dp"
+            app:fabCradleRoundedCornerRadius="20dp"
+            app:fabCradleVerticalOffset="10dp"
+            android:backgroundTint="#FFFFFF"
+            style="@style/Widget.MaterialComponents.BottomAppBar.Colored">
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottom_navigation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:background="@android:color/transparent"
+                app:menu="@menu/menu"
+                app:itemIconTint="#4CAF50"
+                app:itemTextColor="#4CAF50" />
+
+        </com.google.android.material.bottomappbar.BottomAppBar>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fab_add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_add"
+            app:backgroundTint="#4CAF50"
+            app:tint="@android:color/white"
+            app:layout_anchor="@id/bottom_app_bar"
+            app:layout_anchorGravity="center" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
